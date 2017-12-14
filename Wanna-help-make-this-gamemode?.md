@@ -1,0 +1,1 @@
+If you would like too add to this gamemode, please add whatever then send it to us at _nohavquick@gmail.com_ and we will see if your features get added!
